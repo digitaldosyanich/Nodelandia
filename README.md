@@ -16,19 +16,6 @@ This approach mirrors how complex workflows in tools like Houdini are built:
 * **Wires** define the flow between them.
 * **Groups/Folders** allow clustering related know-hows into bigger structures (technologies, stages, or domains).
 
-In practice, this allows both:
-
-1. **Logical Data Context** – Nodes as knowledge references, structured notes, or linked resources, which may evolve into new versions over time.
-2. **Processing Context** – Nodes as executable scripts, commands, or transformations that actively process data.
-
-By treating **Action Know-How** as the smallest building block, Nodelandia supports:
-
-* Clear visual organization of complex knowledge.
-* Contextual commentary and annotations at every level.
-* Flexible mixing of executable and purely descriptive workflows.
-
----
-
 ## **Two Primary Contexts**
 
 1. **Logical Data Context** –
@@ -42,8 +29,19 @@ By treating **Action Know-How** as the smallest building block, Nodelandia suppo
    * A space for *executing* transformations and actions on actual data.
    * Nodes here represent scripts, commands, or automated processes.
    * Think of it as **"the cooking"** — actually applying the recipe to ingredients.
-
+  
 **Interaction between contexts**:
 
 * Logical Data can feed into Processing (e.g., a documented workflow spawning an actual automated pipeline).
 * Processing results can be documented back into Logical Data for iterative improvement.
+
+
+By treating **Action Know-How** as the smallest building block, Nodelandia supports:
+
+* Clear visual organization of complex knowledge.
+* Contextual commentary and annotations at every level.
+* Flexible mixing of executable and purely descriptive workflows.
+
+---
+
+
